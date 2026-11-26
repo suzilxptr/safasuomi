@@ -1,4 +1,4 @@
-# SafaSuomi
+# Europa Palvelut
 
 Static cleaning company website built with React, Vite and TypeScript. Supports Finnish (default) and English. The contact form posts to a Vercel serverless function (`api/contact.ts`) that sends the message by SMTP using Nodemailer.
 

@@ -1,10 +1,13 @@
-import { useEffect, useState, type CSSProperties } from "react";
-import { Link } from "react-router-dom";
+import { Fragment, useEffect, useState, type CSSProperties } from "react";
+import { ChevronDown } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { languages, type Language } from "../i18n";
 import { company } from "../config";
+import { serviceIds } from "./Services";
 
 const links = [
+  { id: "", key: "nav.home" },
   { id: "services", key: "nav.services" },
   { id: "about", key: "nav.about" },
   { id: "process", key: "nav.process" },
@@ -13,7 +16,9 @@ const links = [
 
 export default function Header() {
   const { t, i18n } = useTranslation();
+  const { pathname, hash } = useLocation();
   const [open, setOpen] = useState(false);
+  const activeId = pathname === "/" ? hash.slice(1) : "services";
   const current = (i18n.resolvedLanguage ?? "fi") as Language;
 
   useEffect(() => {
@@ -37,21 +42,40 @@ export default function Header() {
     <header className="header">
       <div className="container header-inner">
         <Link to="/" className="logo" onClick={() => setOpen(false)}>
-          <img src="/logo.png" alt={company.name} width="720" height="286" />
+          <img src="/logo.png" alt={company.name} width="770" height="254" />
         </Link>
 
         <nav id="main-nav" className={`nav ${open ? "nav-open" : ""}`} aria-label="Main">
           <div className="nav-links">
-            {links.map((l, i) => (
-              <Link
-                key={l.id}
-                to={`/#${l.id}`}
-                style={{ "--i": i } as CSSProperties}
-                onClick={() => setOpen(false)}
-              >
-                {t(l.key)}
-              </Link>
-            ))}
+            {links.map((l, i) => {
+              const link = (
+                <Link
+                  to={l.id ? `/#${l.id}` : "/"}
+                  className={`nav-link ${l.id === activeId ? "active" : ""}`}
+                  aria-current={l.id === activeId ? "page" : undefined}
+                  style={{ "--i": i } as CSSProperties}
+                  onClick={() => setOpen(false)}
+                >
+                  {t(l.key)}
+                  {l.id === "services" && <ChevronDown className="chevron" size={16} aria-hidden="true" />}
+                </Link>
+              );
+              if (l.id !== "services") return <Fragment key={l.id}>{link}</Fragment>;
+              return (
+                <div key={l.id} className="nav-item">
+                  {link}
+                  <ul className="subnav">
+                    {serviceIds.map((id) => (
+                      <li key={id}>
+                        <Link to={`/services/${id}`} onClick={() => setOpen(false)}>
+                          {t(`services.items.${id}.title`)}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
           </div>
         </nav>
 

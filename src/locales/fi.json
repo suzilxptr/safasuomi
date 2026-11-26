@@ -1,96 +1,81 @@
 {
   "meta": {
-    "title": "SafaSuomi – Ammattimaiset siivouspalvelut",
-    "description": "Luotettavaa koti-, toimisto- ja muuttosiivousta Suomessa. Pyydä ilmainen tarjous jo tänään."
+    "title": "Europa Palvelut – Ammattimaiset siivous- ja muuttopalvelut",
+    "description": "Luotettavia ja laadukkaita siivous- ja muuttopalveluita koteihin ja yrityksille Helsingissä, Espoossa, Vantaalla ja koko Uudellamaalla. Pyydä tarjous jo tänään."
   },
   "nav": {
     "home": "Etusivu",
     "services": "Palvelut",
-    "about": "Miksi valita meidät",
+    "about": "Miksi me",
     "process": "Näin se toimii",
     "contact": "Yhteystiedot",
     "menu": "Avaa valikko",
     "language": "Kieli"
   },
   "hero": {
-    "title": "Puhtaampi tila, kirkkaampi mieli",
-    "subtitle": "Luotettavaa ja ympäristöystävällistä siivousta koteihin ja yrityksille. Me hoidamme siivouksen, jotta sinä voit nauttia vapaa-ajastasi.",
-    "cta": "Pyydä ilmainen tarjous",
-    "secondary": "Palvelumme"
+    "title": "Ammattimaiset siivous- ja muuttopalvelut",
+    "subtitle": "Luotettavia ja laadukkaita palveluita koteihin ja yrityksille Helsingissä, Espoossa, Vantaalla ja koko Uudellamaalla.",
+    "cta": "Pyydä tarjous",
+    "secondary": "Tutustu palveluihin",
+    "badges": {
+      "reliable": "Luotettava palvelu",
+      "flexible": "Joustavat ratkaisut",
+      "local": "Paikallinen ja luotettu"
+    }
+  },
+  "audiences": {
+    "homes": {
+      "title": "Koteihin",
+      "text": "Siivouspalvelut kotiisi – säännöllisesti tai kertaluonteisesti."
+    },
+    "business": {
+      "title": "Yrityksille",
+      "text": "Luotettavaa ja räätälöityä siivousta toimistoille, liiketiloille ja kiinteistöille."
+    },
+    "moving": {
+      "title": "Muuttopalvelut",
+      "text": "Sujuvat muutot, pakkausapu ja muuttoon liittyvä siivous."
+    }
   },
   "services": {
-    "title": "Palvelumme",
-    "subtitle": "Joustavia siivousratkaisuja tarpeidesi mukaan.",
-    "more": "Katso mitä sisältyy",
+    "title": "Suosituimmat palvelumme",
     "items": {
-      "home": {
-        "title": "Kotisiivous",
-        "text": "Säännöllinen tai kertaluonteinen asuntojen ja talojen siivous pölyjen pyyhinnästä keittiöiden ja kylpyhuoneiden perusteelliseen puhdistukseen."
-      },
-      "office": {
-        "title": "Toimistosiivous",
-        "text": "Pidä työpaikkasi siistinä ja viihtyisänä aikatauluun sovitetulla siivouksella, joka sopii yrityksesi aukioloaikoihin."
-      },
-      "moveout": {
-        "title": "Muuttosiivous",
-        "text": "Perusteellinen muuttosiivous, joka täyttää vuokranantajan ja taloyhtiön vaatimukset."
-      },
-      "window": {
-        "title": "Ikkunanpesu",
-        "text": "Raidattomat ikkunat sisältä ja ulkoa koteihin, liikkeisiin ja toimistoihin."
-      },
-      "deep": {
-        "title": "Perussiivous",
-        "text": "Tehokas siivous tiloihin, jotka tarvitsevat erityistä huomiota, myös remontin jälkeen."
-      },
-      "commercial": {
-        "title": "Kiinteistösiivous",
-        "text": "Porrashuoneiden, yleisten tilojen ja yhteisten tilojen siivous taloyhtiöille ja isännöitsijöille."
-      }
+      "home": { "title": "Kotisiivous" },
+      "deep": { "title": "Perussiivous" },
+      "moveout": { "title": "Muuttosiivous" },
+      "window": { "title": "Ikkunanpesu" },
+      "office": { "title": "Toimistosiivous" },
+      "moving": { "title": "Kotimuutto" },
+      "commercial": { "title": "Kiinteistösiivous" }
     }
   },
   "about": {
-    "title": "Miksi valita SafaSuomi?",
-    "subtitle": "Laatua, johon voit luottaa joka kerta.",
+    "title": "Miksi valita Europa Palvelut?",
     "items": {
-      "trusted": {
-        "title": "Luotettavat ammattilaiset",
-        "text": "Kokeneet, taustatarkastetut ja vakuutetut siivoojat."
-      },
-      "eco": {
-        "title": "Ympäristöystävälliset aineet",
-        "text": "Turvallisia perheellesi, lemmikeillesi ja ympäristölle."
-      },
-      "flexible": {
-        "title": "Joustavat aikataulut",
-        "text": "Viikoittain, kahden viikon välein, kuukausittain tai kerran – sinä päätät."
-      },
-      "guarantee": {
-        "title": "Tyytyväisyystakuu",
-        "text": "Etkö ole tyytyväinen? Tulemme uudelleen ja korjaamme asian."
-      }
+      "services": "Kattavat siivous- ja muuttopalvelut",
+      "flexible": "Asiakaslähtöinen ja joustava palvelu",
+      "team": "Ammattitaitoinen ja osaava tiimi",
+      "pricing": "Selkeä ja läpinäkyvä hinnoittelu",
+      "area": "Palvelemme Helsingissä, Espoossa, Vantaalla ja koko Uudellamaalla"
+    },
+    "responsible": {
+      "title": "Vastuullinen palvelu",
+      "text": "Käytämme ympäristöystävällisiä toimintatapoja ja huolella valittuja puhdistusaineita."
     }
   },
   "process": {
     "title": "Näin se toimii",
+    "subtitle": "Selkeä ja yksinkertainen prosessi tarjouspyynnöstä valmiiseen työhön.",
     "steps": {
-      "one": {
-        "title": "Ota yhteyttä",
-        "text": "Kerro meille tilastasi ja siivoustarpeistasi."
-      },
-      "two": {
-        "title": "Saat tarjouksen",
-        "text": "Saat selkeän ja reilun hinnan ilman piilokuluja."
-      },
-      "three": {
-        "title": "Me siivoamme",
-        "text": "Tiimimme saapuu ajallaan ja aloittaa työt."
-      },
-      "four": {
-        "title": "Nauti",
-        "text": "Rentoudu moitteettoman puhtaassa ja raikkaassa tilassa."
-      }
+      "one": "Pyydä tarjous",
+      "two": "Saat ehdotuksen",
+      "three": "Sovi ajankohta",
+      "four": "Palvelu valmis"
     }
+  },
+  "cta": {
+    "title": "Tarvitsetko siivous- tai muuttopalvelua?",
+    "text": "Pyydä sitoumukseton tarjous jo tänään."
   },
   "contact": {
     "title": "Pyydä ilmainen tarjous",
@@ -181,6 +166,17 @@
         "extras": ["Mattojen ja verhoilujen puhdistus", "Seinien ja katon pesu", "Varastotilojen siivous", "Parvekkeen siivous"],
         "note": "Perussiivous kestää tavallista siivousta pidempään, joten tarjous perustuu yleensä tilan kokoon ja kuntoon. Valokuvat auttavat meitä antamaan tarkan hinnan."
       },
+      "moving": {
+        "intro": "Sujuvat ja stressittömät kotimuutot Helsingissä, Espoossa, Vantaalla ja koko Uudellamaalla – huolellista työtä ensimmäisestä laatikosta viimeiseen.",
+        "areas": [
+          { "title": "Suunnittelu ja pakkaus", "items": ["Maksuton tarjous kodin koon ja reitin mukaan", "Pakkausmateriaalit ja muuttolaatikot saatavilla", "Astioiden, vaatteiden ja särkyvien esineiden huolellinen pakkaus", "Huonekalujen purku tarvittaessa"] },
+          { "title": "Lastaus ja kuljetus", "items": ["Huonekalut ja laatikot kannetaan ja lastataan turvallisesti", "Tavarat suojataan peitteillä ja kiinnityshihnoilla", "Kuljetus sopivalla muuttoautolla", "Lyhyet ja paikalliset muutot"] },
+          { "title": "Purku ja paikoilleen asettelu", "items": ["Tavarat kannetaan oikeisiin huoneisiin", "Huonekalut kootaan uudelleen", "Laatikot ja pakkausmateriaalit viedään pois pyynnöstä"] },
+          { "title": "Muuttoon liittyvä siivous", "items": ["Vanhan kodin muuttosiivous", "Uuden kodin siivous ennen sisäänmuuttoa"] }
+        ],
+        "extras": ["Pakkauspalvelu", "Pakkausmateriaalit", "Huonekalujen kokoaminen", "Raskaiden ja isojen esineiden siirto", "Muuttosiivous"],
+        "note": "Kerro muuttopäivä, osoitteet, kerrokset, hissin käyttömahdollisuus ja tavaroiden määrä, niin vastaamme selkeällä hinnalla. Muuton ja muuttosiivouksen yhdistäminen säästää aikaasi."
+      },
       "commercial": {
         "intro": "Kiinteistösiivous taloyhtiöille, isännöitsijöille ja yrityksille: yhteiset tilat pidetään siisteinä, turvallisina ja viihtyisinä asukkaille ja vieraille.",
         "areas": [
@@ -195,7 +191,7 @@
     }
   },
   "footer": {
-    "tagline": "Ammattimaiset siivouspalvelut Suomessa.",
+    "tagline": "Ammattimaiset siivous- ja muuttopalvelut Helsingissä, Espoossa, Vantaalla ja koko Uudellamaalla.",
     "rights": "Kaikki oikeudet pidätetään."
   }
 }

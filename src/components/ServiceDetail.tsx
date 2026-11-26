@@ -3,7 +3,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { company } from "../config";
 import Contact from "./Contact";
-import { serviceIcons, serviceIds, type ServiceId } from "./Services";
+import { ServiceIcon, serviceIds, type ServiceId } from "./Services";
 
 type Area = { title: string; items: string[] };
 
@@ -34,7 +34,7 @@ export default function ServiceDetail() {
       <section className="page-hero">
         <div className="container">
           <Link to="/#services" className="back-link">← {t("serviceDetail.back")}</Link>
-          <div className="page-hero-icon" aria-hidden="true">{serviceIcons[id]}</div>
+          <div className="page-hero-icon"><ServiceIcon id={id} size={32} strokeWidth={1.6} /></div>
           <h1>{title}</h1>
           <p>{t(`${base}.intro`)}</p>
           <a href="#contact" className="btn btn-primary">{t("hero.cta")}</a>
@@ -96,7 +96,7 @@ export default function ServiceDetail() {
               .map((s) => (
                 <li key={s}>
                   <Link to={`/services/${s}`}>
-                    <span aria-hidden="true">{serviceIcons[s]}</span>
+                    <ServiceIcon id={s} size={20} strokeWidth={1.8} />
                     {t(`services.items.${s}.title`)}
                   </Link>
                 </li>

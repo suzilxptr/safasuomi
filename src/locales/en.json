@@ -1,96 +1,81 @@
 {
   "meta": {
-    "title": "SafaSuomi – Professional Cleaning Services",
-    "description": "Reliable home, office and move-out cleaning in Finland. Request a free quote today."
+    "title": "Europa Palvelut – Professional Cleaning & Moving Services",
+    "description": "Reliable, high-quality cleaning and moving services for homes and businesses in Helsinki, Espoo, Vantaa and across Uusimaa. Request a quote today."
   },
   "nav": {
     "home": "Home",
     "services": "Services",
-    "about": "Why us",
-    "process": "How it works",
+    "about": "Why Us",
+    "process": "How It Works",
     "contact": "Contact",
     "menu": "Toggle menu",
     "language": "Language"
   },
   "hero": {
-    "title": "A cleaner space, a clearer mind",
-    "subtitle": "Reliable, eco-friendly cleaning for homes and businesses. We take care of the cleaning so you can enjoy your time.",
-    "cta": "Get a free quote",
-    "secondary": "Our services"
+    "title": "Professional Cleaning & Moving Services",
+    "subtitle": "Reliable, high-quality services for homes and businesses in Helsinki, Espoo, Vantaa and across Uusimaa.",
+    "cta": "Request a Quote",
+    "secondary": "Explore Services",
+    "badges": {
+      "reliable": "Reliable Service",
+      "flexible": "Flexible Solutions",
+      "local": "Local & Trusted"
+    }
+  },
+  "audiences": {
+    "homes": {
+      "title": "For Homes",
+      "text": "Cleaning services for your home – regularly or as a one-time service."
+    },
+    "business": {
+      "title": "For Businesses",
+      "text": "Reliable and customized cleaning for offices, retail spaces and properties."
+    },
+    "moving": {
+      "title": "Moving Services",
+      "text": "Smooth moves, packing support and move-related cleaning."
+    }
   },
   "services": {
-    "title": "Our services",
-    "subtitle": "Flexible cleaning solutions tailored to your needs.",
-    "more": "See what's included",
+    "title": "Our Popular Services",
     "items": {
-      "home": {
-        "title": "Home cleaning",
-        "text": "Regular or one-off cleaning of apartments and houses, from dusting to deep cleaning of kitchens and bathrooms."
-      },
-      "office": {
-        "title": "Office cleaning",
-        "text": "Keep your workplace tidy and welcoming with scheduled cleaning that fits around your business hours."
-      },
-      "moveout": {
-        "title": "Move-out cleaning",
-        "text": "Thorough end-of-tenancy cleaning that meets landlord and housing company requirements."
-      },
-      "window": {
-        "title": "Window cleaning",
-        "text": "Streak-free windows, inside and out, for homes, shops and offices."
-      },
-      "deep": {
-        "title": "Deep cleaning",
-        "text": "Intensive cleaning for spaces that need extra attention, including after renovations."
-      },
-      "commercial": {
-        "title": "Property cleaning",
-        "text": "Stairwells, common areas and shared facilities for housing companies and property managers."
-      }
+      "home": { "title": "Home Cleaning" },
+      "deep": { "title": "Deep Cleaning" },
+      "moveout": { "title": "Move-Out Cleaning" },
+      "window": { "title": "Window Cleaning" },
+      "office": { "title": "Office Cleaning" },
+      "moving": { "title": "Home Moving" },
+      "commercial": { "title": "Property Cleaning" }
     }
   },
   "about": {
-    "title": "Why choose SafaSuomi?",
-    "subtitle": "Quality you can trust, every single time.",
+    "title": "Why Choose Europa Palvelut?",
     "items": {
-      "trusted": {
-        "title": "Trusted professionals",
-        "text": "Experienced, background-checked and insured cleaners."
-      },
-      "eco": {
-        "title": "Eco-friendly products",
-        "text": "Safe for your family, pets and the environment."
-      },
-      "flexible": {
-        "title": "Flexible scheduling",
-        "text": "Weekly, bi-weekly, monthly or one-time — you decide."
-      },
-      "guarantee": {
-        "title": "Satisfaction guarantee",
-        "text": "Not happy? We will come back and make it right."
-      }
+      "services": "Comprehensive cleaning and moving services",
+      "flexible": "Customer-focused and flexible service",
+      "team": "Skilled and professional team",
+      "pricing": "Clear and transparent pricing",
+      "area": "Serving Helsinki, Espoo, Vantaa and across Uusimaa"
+    },
+    "responsible": {
+      "title": "Responsible Service",
+      "text": "We use environmentally friendly practices and carefully selected cleaning products."
     }
   },
   "process": {
-    "title": "How it works",
+    "title": "How It Works",
+    "subtitle": "A simple and clear process from request to completion.",
     "steps": {
-      "one": {
-        "title": "Contact us",
-        "text": "Tell us about your space and what you need."
-      },
-      "two": {
-        "title": "Get a quote",
-        "text": "Receive a clear, fair price with no hidden fees."
-      },
-      "three": {
-        "title": "We clean",
-        "text": "Our team arrives on time and gets to work."
-      },
-      "four": {
-        "title": "Enjoy",
-        "text": "Relax in a spotless, fresh-smelling space."
-      }
+      "one": "Request a Quote",
+      "two": "Get a Proposal",
+      "three": "Schedule a Time",
+      "four": "Service Completed"
     }
+  },
+  "cta": {
+    "title": "Need a Cleaning or Moving Service?",
+    "text": "Request a no-obligation quote today."
   },
   "contact": {
     "title": "Request a free quote",
@@ -181,6 +166,17 @@
         "extras": ["Carpet and upholstery cleaning", "Wall and ceiling washing", "Storage room cleaning", "Balcony cleaning"],
         "note": "A deep clean takes longer than a regular visit, so we usually quote based on the size and condition of the space. Photos help us give a precise price."
       },
+      "moving": {
+        "intro": "Smooth, stress-free home moves in Helsinki, Espoo, Vantaa and across Uusimaa, with careful handling from the first box to the last.",
+        "areas": [
+          { "title": "Planning and packing", "items": ["Free quote based on the size of your home and the route", "Packing materials and boxes available", "Careful packing of dishes, clothes and fragile items", "Furniture disassembly where needed"] },
+          { "title": "Loading and transport", "items": ["Furniture and boxes carried and loaded safely", "Items protected with blankets and straps", "Transport in a suitable moving van", "Short-distance and local moves"] },
+          { "title": "Unloading and set-up", "items": ["Items carried to the right rooms", "Furniture reassembled", "Boxes and packing material taken away on request"] },
+          { "title": "Move-related cleaning", "items": ["Move-out cleaning of the old home", "Cleaning of the new home before you move in"] }
+        ],
+        "extras": ["Packing service", "Packing materials", "Furniture assembly", "Heavy and bulky item moving", "Move-out cleaning"],
+        "note": "Tell us your moving date, addresses, floors, lift access and the amount of belongings, and we will reply with a clear price. Combining moving and move-out cleaning saves you time."
+      },
       "commercial": {
         "intro": "Property cleaning for housing companies, property managers and businesses: shared areas kept clean, safe and welcoming for residents and visitors.",
         "areas": [
@@ -195,7 +191,7 @@
     }
   },
   "footer": {
-    "tagline": "Professional cleaning services in Finland.",
+    "tagline": "Professional cleaning and moving services in Helsinki, Espoo, Vantaa and across Uusimaa.",
     "rights": "All rights reserved."
   }
 }
