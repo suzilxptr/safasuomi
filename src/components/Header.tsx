@@ -42,7 +42,7 @@ export default function Header() {
     <header className="header">
       <div className="container header-inner">
         <Link to="/" className="logo" onClick={() => setOpen(false)}>
-          <img src="/logo.png" alt={company.name} width="900" height="695" />
+          <img src="/logo.png" alt={company.name} width="1101" height="359" />
         </Link>
 
         <nav id="main-nav" className={`nav ${open ? "nav-open" : ""}`} aria-label="Main">
